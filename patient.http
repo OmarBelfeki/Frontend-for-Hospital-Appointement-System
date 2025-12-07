@@ -1,0 +1,28 @@
+### Register a new patient
+POST http://localhost:2002/patients
+Content-Type: application/json
+
+{
+  "id": "P001",
+  "name": "John Doe",
+  "passwordHash": "hash123"
+}
+
+
+### Register the same patient again (should return 409 CONFLICT)
+POST http://localhost:2002/patients
+Content-Type: application/json
+
+{
+  "id": "P001",
+  "name": "Duplicate Patient",
+  "passwordHash": "anotherhash"
+}
+
+### Get patient by ID
+GET http://localhost:2002/patients
+Accept: application/json
+
+### Get patient that does NOT exist (will return null or 404 depending on DAO)
+GET http://localhost:2002/patients/UNKNOWN
+Accept: application/json

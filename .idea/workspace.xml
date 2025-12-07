@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d7a4dc93-5d2b-4aa7-8f92-6ca88c18b899" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="36RD3sdUhiZ7KAptCvy6mU4Is5t" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;HTTP Request.appointement | Cancel appointment.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.appointement | Get appointments for doctor.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.appointement | Get appointments for patient.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.doctor | Get all doctors.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.doctor | Get doctor by ID.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.patient | Get patient by ID.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/omarbelfeki/Desktop/lsi3/app repartie/HospitalSystem/hospital-frontend&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/omarbelfeki/.local/share/JetBrains/Toolbox/apps/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="appointement | Cancel appointment" value="STOPPED" />
+              <entry key="appointement | Get appointments for doctor" value="STOPPED" />
+              <entry key="appointement | Get appointments for patient" value="STOPPED" />
+              <entry key="doctor | Get doctor by ID" value="STOPPED" />
+              <entry key="patient | Get patient by ID" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="HTTP Request.appointement | Get appointments for patient">
+    <configuration name="appointement | Cancel appointment" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/appointement.http" executionIdentifier="Cancel appointment" index="5" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="appointement | Get appointments for doctor" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/appointement.http" executionIdentifier="Get appointments for doctor" index="4" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="appointement | Get appointments for patient" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/appointement.http" executionIdentifier="Get appointments for patient" index="3" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="doctor | Get doctor by ID" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/doctor.http" executionIdentifier="Get doctor by ID" index="4" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="patient | Get patient by ID" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/patient.http" executionIdentifier="Get patient by ID" index="3" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.appointement | Get appointments for patient" />
+        <item itemvalue="HTTP Request.appointement | Get appointments for doctor" />
+        <item itemvalue="HTTP Request.patient | Get patient by ID" />
+        <item itemvalue="HTTP Request.doctor | Get doctor by ID" />
+        <item itemvalue="HTTP Request.appointement | Cancel appointment" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d7a4dc93-5d2b-4aa7-8f92-6ca88c18b899" name="Changes" comment="" />
+      <created>1764960293842</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764960293842</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

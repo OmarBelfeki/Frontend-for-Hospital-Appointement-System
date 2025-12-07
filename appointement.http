@@ -1,0 +1,38 @@
+### Book an appointment
+POST http://localhost:2002/appointments
+Content-Type: application/json
+
+{
+  "id": "A100",
+  "patientId": "1",
+  "doctorId": "D100",
+  "date": "2025-01-10T10:00:00"
+}
+
+
+### Book an appointment (duplicate, should return 409 CONFLICT)
+POST http://localhost:2002/appointments
+Content-Type: application/json
+
+{
+  "id": "A100",
+  "patientId": "P001",
+  "doctorId": "D100",
+  "date": "2025-01-10T10:00:00"
+}
+
+
+### Get appointments for patient
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+
+
+### Get appointments for doctor
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+
+### Cancel appointment
+DELETE http://localhost:2002/appointments/1
+
+### Cancel appointment that does NOT exist (expect 404)
+DELETE http://localhost:2002/appointments/UNKNOWN

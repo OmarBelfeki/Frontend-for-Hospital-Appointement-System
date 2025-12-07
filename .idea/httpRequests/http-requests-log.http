@@ -1,0 +1,287 @@
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-07T201441.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-07T165807.200.json
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-07T165754.200.json
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-07T165709.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-07T165540.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-07T165111.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T110520.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T110511.200.json
+
+###
+
+GET http://localhost:2002/patients
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T105700.200.json
+
+###
+
+GET http://localhost:2002/patients
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+###
+
+GET http://localhost:2002/patients/P001
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T104832.200.json
+
+###
+
+GET http://localhost:2002/patients/P001
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T104530.200.json
+
+###
+
+GET http://localhost:2002/doctors/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T103459.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/123
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T102209.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T102154.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T101830.200.json
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T101805.200.json
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T101804.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T101800.200.json
+
+###
+
+DELETE http://localhost:2002/appointments/1
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-12-06T101748.404.json
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T101000.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T100952.200.json
+
+###
+
+GET http://localhost:2002/doctors/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T100943.200.json
+
+###
+
+GET http://localhost:2002/appointments/patient/1234567
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T100829.200.json
+
+###
+
+GET http://localhost:2002/appointments/doctor/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T100815.200.json
+
+###
+
+GET http://localhost:2002/doctors/1
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T100739.200.json
+
+###
+
+GET http://localhost:2002/doctors
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-06T100728.200.json
+
+###
+
+DELETE http://localhost:2002/appointments/1
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+###
+
+GET http://localhost:2002/doctors
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/WebStorm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-12-05T195734.200.json
+
+###
+

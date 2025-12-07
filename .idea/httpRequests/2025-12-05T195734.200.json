@@ -1,0 +1,8 @@
+[
+  {
+    "id": "D100",
+    "name": "Dr. Alice Smith",
+    "passwordHash": "hashedpassword123",
+    "specialization": "Cardiology"
+  }
+]

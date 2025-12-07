@@ -1,0 +1,26 @@
+[
+  {
+    "id": "",
+    "name": "",
+    "passwordHash": "",
+    "specialization": ""
+  },
+  {
+    "id": "1",
+    "name": "Omar",
+    "passwordHash": "1",
+    "specialization": "doc"
+  },
+  {
+    "id": "123",
+    "name": "ooo",
+    "passwordHash": "cbn",
+    "specialization": "rtyui"
+  },
+  {
+    "id": "D100",
+    "name": "Dr. Alice Smith",
+    "passwordHash": "hashedpassword123",
+    "specialization": "Cardiology"
+  }
+]
